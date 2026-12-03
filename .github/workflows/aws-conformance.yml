@@ -18,7 +18,7 @@ jobs:
       - run: corepack enable && corepack prepare pnpm@9.15.0 --activate
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: 24, cache: pnpm }
-      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: ${{ vars.XERO_AWS_CONFORMANCE_ROLE_ARN }}
           aws-region: ${{ vars.XERO_TEST_AWS_REGION }}
