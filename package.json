@@ -25,7 +25,7 @@
     "@aws-sdk/client-sqs": "^3.0.0",
     "@aws-sdk/credential-providers": "^3.0.0",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "@xero/aws-identity": "workspace:*",
     "@xero/controller": "workspace:*",
     "@xero/core": "workspace:*",
@@ -36,11 +36,11 @@
     "@xero/shared": "workspace:*",
     "@xero/specification": "workspace:*",
     "@xero/telemetry": "workspace:*",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.46.0",
-    "vitest": "^5.1.0",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2",
     "yaml": "^2.0.0"
   }
 }
